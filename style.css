@@ -8,15 +8,20 @@ box-sizing: border-box;
 
 
 span{
-color: rgb(41, 11, 131);
+color: white;
 font-size: 30px;
 font-weight: bold;
 }
 
+a{
+color: white;
+text-decoration: none;
+}
 
 header{
-background-color: white;
-color: aliceblue;
+    padding: 15px 40px;
+    background-color:blue;
+border: 1px solid white;
 display: flex;
 justify-content: space-between;
 align-items: center;
@@ -25,6 +30,7 @@ align-items: center;
 
 
 ul{
+color: aliceblue;
 display: flex;
 list-style: none;
 gap: 30px;
@@ -32,9 +38,9 @@ gap: 30px;
 
 button
 {
+    color: blue;
 padding: 10px 20px;
-background-color: rgb(41, 13, 225);
-color: rgb(209, 20, 20);
+background-color: white;
 border: none;
 border-radius: 5px;
 cursor: pointer;
